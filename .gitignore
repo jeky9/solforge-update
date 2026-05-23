@@ -1,33 +1,24 @@
-# Local
-.env
-data/
-*.db
-*.db-journal
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.venv/
-venv/
-env/
-*.egg-info/
-.pytest_cache/
-
-# Node
+# Frontend
 node_modules/
+.next/
+out/
+*.tsbuildinfo
 
-# OS
-.DS_Store
-Thumbs.db
+# Backend
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+.env
+*.db
+data/
 
 # IDE
 .vscode/
 .idea/
 *.swp
 
-# Build artifacts
-dist/
-build/
-.netlify/
+# OS
+.DS_Store
+Thumbs.db

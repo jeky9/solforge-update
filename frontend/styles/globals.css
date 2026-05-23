@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0f;
+  --bg-elev: #14141d;
+  --border: #2a2a3a;
+  --text: #e8e8ef;
+  --text-dim: #8b8b9e;
+  --accent: #f97316;
+  --success: #10b981;
+  --error: #ef4444;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-monospace, "SF Mono", Menlo, Monaco, "Cascadia Code", monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-xl border border-forge-500/20 rounded-2xl;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-forge-600 to-orange-600 hover:from-forge-500 hover:to-orange-500 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 shadow-lg shadow-forge-500/25 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-ghost {
+  @apply text-forge-300 hover:text-forge-100 hover:bg-forge-500/10 py-2 px-4 rounded-xl transition-all;
+}
+
+.input-field {
+  @apply w-full bg-white/5 border border-forge-500/20 rounded-xl px-4 py-3 text-forge-100 placeholder-forge-400/50 focus:outline-none focus:border-forge-500/50 focus:ring-2 focus:ring-forge-500/20 transition-all font-mono text-sm;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #fb923c, #f97316, #ea580c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.code-block {
+  @apply bg-black/30 rounded-xl p-4 overflow-x-auto font-mono text-sm;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #431407; border-radius: 3px; }

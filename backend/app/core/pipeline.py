@@ -15,6 +15,7 @@ from app.agents.edge_case_hunter import EdgeCaseHunter
 from app.agents.fuzz_generator import FuzzGenerator
 from app.agents.gas_profiler import GasProfiler
 from app.agents.property_tester import PropertyTester
+from app.agents.reentrancy_detector import ReentrancyDetector
 from app.agents.synthesis import TestSuiteCompiler
 from app.core.preprocessor import chunk_contract, extract_metadata
 from app.core.token_tracker import TokenTracker
@@ -29,6 +30,7 @@ class GenerationPipeline:
             EdgeCaseHunter(tracker),
             GasProfiler(tracker),
             CoverageAnalyzer(tracker),
+            ReentrancyDetector(tracker),
         ]
         self.synth = TestSuiteCompiler(tracker)
 

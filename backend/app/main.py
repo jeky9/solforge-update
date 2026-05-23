@@ -35,8 +35,8 @@ AGENT_ROLES = [
     AgentInfo(name="fuzz_generator", role="Designs bounded fuzz inputs with vm.assume / bound"),
     AgentInfo(name="edge_case_hunter", role="Adversarial inputs and boundary conditions"),
     AgentInfo(name="gas_profiler", role="Pins gas usage at known boundaries via gasleft snapshots"),
-    AgentInfo(name="coverage_analyzer", role="Pairs every branch with happy + revert path tests"),
-    AgentInfo(name="synthesis_compiler", role="Merges 5 agent outputs into a single .t.sol file"),
+    AgentInfo(name="coverage_analyzer", role="Maps untested branches and generates targeted tests"),
+    AgentInfo(name="reentrancy_detector", role="Detects reentrancy vulnerabilities and generates attack tests"),
 ]
 
 
